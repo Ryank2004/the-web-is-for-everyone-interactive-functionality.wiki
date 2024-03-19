@@ -4,4 +4,6 @@ Vandaag begon de nieuwe sprint. Na de springplanning ben ik begonnen met het doo
 
 Samen met mijn groepsgenoten van De Hallen hebben we een User Story gemaakt die past bij deze sprint. Daarna hebben we geschetst met onze projectcoach (Syd) hoe je data kan posten en of er (al) een POST endpoint is van de API en hoe deze werkt. Deze schets vind je bij [analyseren](https://github.com/Ryank2004/the-web-is-for-everyone-interactive-functionality/wiki/Analyseren)
 
-Ik eb
+Ik ben ook begonnen met een ontwerp tekenen en een Wireflow, daar ga ik morgen mee verder.
+
+## 19/03/2024
