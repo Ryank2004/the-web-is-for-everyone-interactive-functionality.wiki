@@ -1,0 +1,14 @@
+/.../g: Dit zijn de begin- en eindtekens van een reguliere expressie in JavaScript. Alles wat tussen deze slashes staat, maakt deel uit van het zoekpatroon. De g aan het einde is een 'vlag' die staat voor 'globaal', wat betekent dat de zoekopdracht alle overeenkomsten in de string moet vinden, niet alleen de eerste.
+^: Dit is een speciaal teken in reguliere expressies dat 'begin van de string' betekent. Als dit teken aan het begin van een zoekpatroon staat, zal het systeem alleen zoeken naar overeenkomsten aan het begin van de te onderzoeken tekst.
+$: Dit is het tegenovergestelde van ^: het staat voor 'einde van de string'. Als dit teken aan het einde van een zoekpatroon staat, zoekt het systeem alleen naar overeenkomsten aan het einde van de te onderzoeken tekst.
+\/: Dit is de manier waarop een slash (/) in een reguliere expressie wordt geschreven. Normaal wordt de slash gebruikt om het begin en het einde van de reguliere expressie aan te duiden, dus als je een daadwerkelijke slash in het patroon wilt opnemen, moet je er een backslash (\) voor zetten. Dit heet 'escaping'. In normale tekst vertegenwoordigt de slash gewoon zichzelf, maar hier in een reguliere expressie moet je het schrijven als \/.
+|: Dit teken staat voor 'OF' in reguliere expressies. Het betekent dat het patroon aan de linkerkant van het teken of het patroon aan de rechterkant van het teken kan overeenkomen.
+Samengevoegd: /^\/|\/$/g
+Dus als we al deze stukken samenbrengen:
+
+^\/ betekent: zoek naar een slash (/) aan het begin van de tekst.
+\/$ betekent: zoek naar een slash (/) aan het einde van de tekst.
+| betekent dat aan een van deze twee voorwaarden kan worden voldaan: de slash kan aan het begin zijn of aan het einde.
+Deze hele uitdrukking wordt gebruikt in methodes zoals string.replace() om alle slashes aan het begin of het einde van een tekst (de string) te vinden en te verwijderen. Wanneer toegepast zoals in currentPath.replace(/^\/|\/$/g, ''), verwijdert het begin- en eindslashes uit de string die in currentPath is opgeslagen. Als currentPath bijvoorbeeld zou zijn /over-ons/, verandert het na de vervanging in over-ons.
+
+De reden om dit te doen in webontwikkeling is meestal om URL-paden te normaliseren voor vergelijking of andere doeleinden, omdat sommige frameworks of situaties een leidende of volgende slash vereisen, terwijl andere dat niet doen. Dit zorgt ervoor dat, ongeacht hoe de paden zijn opgezet, ze op een consistente manier kunnen worden vergeleken.
