@@ -1,4 +1,5 @@
-```
+``` javascript
+
 document.addEventListener("DOMContentLoaded", () => {
   // Krijg de huidige path van de URL.
   const currentPath = window.location.pathname;
