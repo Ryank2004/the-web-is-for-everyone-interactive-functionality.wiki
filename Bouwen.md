@@ -1,3 +1,33 @@
+## Nieuw header design
+
+Ik maak gebruik van SVG images voor mijn "golven". Deze maak ik op https://www.shapedivider.app/
+
+```css
+
+.header-wave {
+    position: absolute;
+    width: 100%;
+    left: 0;
+    overflow: hidden;
+    line-height: 0;
+}
+
+.header-wave svg {
+    position: relative;
+    display: block;
+    width: calc(140% + 1.3px);
+    height: 145px;
+    z-index: -1;
+}
+
+.header-wave .shape-fill {
+    fill: var(--secundaireAchtergrondKleur);
+}
+
+```
+
+
+
 ``` javascript
 
 document.addEventListener("DOMContentLoaded", () => {
