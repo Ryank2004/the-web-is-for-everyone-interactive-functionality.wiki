@@ -39,7 +39,7 @@ $: Dit is het tegenovergestelde van ^: het staat voor 'einde van de string'. Als
 |: Dit teken staat voor 'OF' in reguliere expressies. Het betekent dat het patroon aan de linkerkant van het teken of het patroon aan de rechterkant van het teken kan overeenkomen.
 Samengevoegd: /^\/|\/$/g
 
-Dus als we al deze stukken samenbrengen:
+Dus als ik deze stukken samenbreng:
 
 ^\/ betekent: zoek naar een slash (/) aan het begin van de tekst.
 \/$ betekent: zoek naar een slash (/) aan het einde van de tekst.
