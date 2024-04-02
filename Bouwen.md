@@ -26,7 +26,7 @@ Ik maak gebruik van SVG images voor mijn "golven". Deze maak ik op https://www.s
 
 ```
 
-### Javascript uitleg voor active states header.
+### Javascript uitleg voor active states header
 
 ``` javascript
 
