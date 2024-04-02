@@ -28,6 +28,8 @@ Ik maak gebruik van SVG images voor mijn "golven". Deze maak ik op https://www.s
 
 ### Javascript uitleg voor active states header
 
+Ik maak gebruik van feedback in de header, zodat de gebruiker weet waar hij zich bevindt op de website. Dit was alleen een stuk ingewikkelder dan ik dacht, omdat ik wou dat wanneer de gebruiker op de homepagina zit dat die dan al actief is. Dit zorgt voor complexe JavaScript. Die leg ik hieronder nog even (voor mezelf) uit. Ik zou dit namelijk nog lang niet uit mijn hoofd kunnen vertalen.
+
 ``` javascript
 
 document.addEventListener("DOMContentLoaded", () => {
