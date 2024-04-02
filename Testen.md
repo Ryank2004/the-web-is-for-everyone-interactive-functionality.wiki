@@ -13,5 +13,7 @@ Ik scoor heel hoog op de lighthouse test. Dit komt doordat:
 
 ### Contrast test
 
+Ik heb er bewust voor gekozen om alle tekst op de lichtblauwe achtergrond te laten zien. Op de donkere kleur zou de tekst niet goedgekeurd worden. Deze combinatie is wel goed!
+
 <img width="1054" alt="Screenshot 2024-04-02 at 22 39 20" src="https://github.com/Ryank2004/the-web-is-for-everyone-interactive-functionality/assets/25478764/6234b2a0-635e-4d60-8715-cbd5600dc7b7">
 
