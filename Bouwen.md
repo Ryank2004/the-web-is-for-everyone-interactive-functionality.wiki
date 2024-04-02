@@ -1,3 +1,78 @@
+### Mobile first
+
+Ik werk altijd mobile first. Dit doe ik door code te schrijven voor de mobiele website en daarna media queries toe te voegen voor de verdere breakpoints. Uit feedback van sprint 6 van De Voorhoede heb ik geleerd dat ik niet een lap code voor mobiel moet schrijven en daaronder een nieuwe lap code voor tablet en desktop. De gouden tip was dat ik per onderdeel van mijn website moest kijken wat de breakpoints zijn. Een ding kan op 500px al lelijk zijn terwijl de andere pas bij 700px lelijk word.
+Dit zorgt ook voor veel minder scroll tijd, omdat je alles op één plek hebt.
+
+Dit hebt ik als volgt geschreven:
+```CSS
+
+
+.lijst-item {
+    display: none;
+    margin-right: 1em;
+    padding: .5em 1em;
+    border-radius: .9em;
+    font-weight: 500;
+    font-size: 1em;
+}
+
+.lijst-button {
+    display: none;
+    font-weight: 500;
+    font-size: 1.2em;
+    color: var(--tekstAchtergrondKleur);
+    border: 4px solid var(--tekstAchtergrondKleur);
+    background-color: var(--secundaireAchtergrondKleur);
+    padding: .4em 1em;
+    border-radius: .9em;
+    transition: background-color 0.3s ease-out, color 0.3s ease-out;
+}
+
+
+.lijst-button:hover{
+    background-color: #1995AD;
+    color: white;
+}
+
+@media screen and (min-width: 900px) {
+    
+    .lijst-item {
+        display: block;
+    }
+
+    .lijst-button {
+        display: inline-block;
+    }
+}
+
+
+@media  screen and (min-width: 1140px) {
+    
+    .lijst-item {
+        font-size: 1.2em;
+        margin-right: 1.1em;
+    }
+
+    .lijst-button {
+        font-size: 1.35em;
+        padding: .5em 1.1em;
+    }
+}
+
+@media  screen and (min-width: 1380px) {
+    
+    .lijst-item {
+        font-size: 1.5em;
+        margin-right: 1.2em;
+    }
+
+    .lijst-button {
+        font-size: 1.5em;
+        padding: .6em 1.2em;
+    }
+}
+```
+
 ### Nieuw header design
 
 Ik maak gebruik van SVG images voor mijn "golven". Deze maak ik op https://www.shapedivider.app/
