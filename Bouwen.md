@@ -4,7 +4,7 @@ Ik werk altijd mobile first. Dit doe ik door code te schrijven voor de mobiele w
 Dit zorgt ook voor veel minder scroll tijd, omdat je alles op één plek hebt.
 
 Dit hebt ik als volgt geschreven:
-```CSS
+```css
 
 
 .lijst-item {
