@@ -8,4 +8,16 @@ Ik ben ook begonnen met een ontwerp tekenen en een Wireflow, daar ga ik morgen m
 
 ## 19/03/2024
 
-Ik heb vandaag mijn breakdown schets en Wireflow afgemaakt. Deze vind je terug bij [Ontwerpen](https://github.com/Ryank2004/the-web-is-for-everyone-interactive-functionality/wiki/Ontwerpen). 
+Ik heb vandaag mijn breakdown schets en Wireflow afgemaakt. Deze vind je terug bij [Ontwerpen](https://github.com/Ryank2004/the-web-is-for-everyone-interactive-functionality/wiki/Ontwerpen).
+
+## 20/03/2024
+
+Vandaag ben ik begonnen met het opzetten van mijn code. Zoals alle mapjes aanmaken en zorgen dat de server werkt. Ik wil deze sprint opnieuw de site opbouwen, maar heb wel wat dingen gekopieerd van de vorige sprint.
+
+## 22/03/2024
+
+Ik heb niet veel tijd gehad vandaag, maar heb wel mijn nieuwe header design toegepast. Dit heb ik gedaan met svg's. Lees hier meer over bij [bouwen](https://github.com/Ryank2004/the-web-is-for-everyone-interactive-functionality/wiki/Bouwen)
+
+## 25/03/2024
+
+Deze week ga ik werken aan feedback aan de gebruiker. Ik wil graag dat de gebruiker in de header kan zien op welke pagina hij zich bevindt. Dit was best lastig, want ik moest diep in JavaScript gaan. Ik vond het heel moeilijk om te begrijpen en zou het zeker nog niet uit mijn hoofd kunnen. Ik heb het daarom uitgebreid uitgelegd bij [bouwen](https://github.com/Ryank2004/the-web-is-for-everyone-interactive-functionality/wiki/Bouwen).
