@@ -21,3 +21,13 @@ Ik heb niet veel tijd gehad vandaag, maar heb wel mijn nieuwe header design toeg
 ## 25/03/2024
 
 Deze week ga ik werken aan feedback aan de gebruiker. Ik wil graag dat de gebruiker in de header kan zien op welke pagina hij zich bevindt. Dit was best lastig, want ik moest diep in JavaScript gaan. Ik vond het heel moeilijk om te begrijpen en zou het zeker nog niet uit mijn hoofd kunnen. Ik heb het daarom uitgebreid uitgelegd bij [bouwen](https://github.com/Ryank2004/the-web-is-for-everyone-interactive-functionality/wiki/Bouwen).
+
+## 27/03/2024
+
+Vandaag heb ik mijn website alvast live gezet via Cyclic. Je kan hier bij [Integreren](https://github.com/Ryank2004/the-web-is-for-everyone-interactive-functionality/wiki/Integeren) lezen hoe ik dat heb gedaan.
+
+Verder ben ik vandaag verder gegaan aan code schrijven.
+
+## 29/03/2024
+
+Dit weekend ben ik bezig geweest met de deeltaak die we woensdag van Krijn hebben gekregen.
