@@ -7,3 +7,5 @@ Samen met mijn groepsgenoten van De Hallen hebben we een User Story gemaakt die 
 Ik ben ook begonnen met een ontwerp tekenen en een Wireflow, daar ga ik morgen mee verder.
 
 ## 19/03/2024
+
+Ik heb vandaag mijn breakdown schets en Wireflow afgemaakt. Deze vind je terug bij [Ontwerpen](https://github.com/Ryank2004/the-web-is-for-everyone-interactive-functionality/wiki/Ontwerpen). 
