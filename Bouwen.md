@@ -100,6 +100,15 @@ Ik maak gebruik van SVG images voor mijn "golven". Deze maak ik op https://www.s
 }
 
 ```
+### Feedback & Feedforward
+
+**Feedback**
+
+Als je over de buttons heen hoverd verandert de kleur, dit laat zien dat het iets doet. Deze styling komt bij elke button terug. Vervolgens ziet de gebruiker in de navigatiebalk waar hij zich bevindt. Op de homepagina is deze automatisch gekleurd, waneer de gebruiker op de initiatieven pagina klikt veranderd die van kleur en verdwijnt de kleur bij de homepagina. Dit was een pittig stukje JavaScript, die ik hieronder uitgebreid uitleg.
+
+**Feedforward**
+
+Als feedforward heb ik alleen nog maar cursor states gebruikt. Wanneer de gebruiker hovered over iets waar hij op kan klikken veranderd de cursor naar een pointer. Zo weet de gebruiker dat hij er op kan klikken.
 
 ### Javascript uitleg voor active states header
 
