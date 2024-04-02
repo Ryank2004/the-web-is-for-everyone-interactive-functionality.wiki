@@ -1,4 +1,4 @@
-## Nieuw header design
+### Nieuw header design
 
 Ik maak gebruik van SVG images voor mijn "golven". Deze maak ik op https://www.shapedivider.app/
 
@@ -26,7 +26,7 @@ Ik maak gebruik van SVG images voor mijn "golven". Deze maak ik op https://www.s
 
 ```
 
-
+### Javascript uitleg voor active states header.
 
 ``` javascript
 
