@@ -17,3 +17,25 @@ Ik heb er bewust voor gekozen om alle tekst op de lichtblauwe achtergrond te lat
 
 <img width="1054" alt="Screenshot 2024-04-02 at 22 39 20" src="https://github.com/Ryank2004/the-web-is-for-everyone-interactive-functionality/assets/25478764/6234b2a0-635e-4d60-8715-cbd5600dc7b7">
 
+### Browser test
+
+Ik heb met BrowserStack kunnen testen op verschillende browser en devices.
+
+Hier zie je een voorbeeld van het testen op een Samsung s10 op Edge:
+
+<img width="810" alt="Screenshot 2024-04-03 at 11 37 21" src="https://github.com/Ryank2004/the-web-is-for-everyone-interactive-functionality/assets/25478764/e22e1ff6-2499-4ebd-ab81-5986d5b683d1">
+
+Na veel testen gedaan te hebben werkt de wesbite op deze browsers:
+
+* Safari
+* Chrome
+* Firefox
+* Opera
+* Edge
+
+En op deze devices:
+
+* Alle Iphones
+* Alle Samsung galaxy's
+* Galaxy Fold (niet ingeklapt)
+* Galaxy tab
