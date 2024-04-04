@@ -31,3 +31,17 @@ Verder ben ik vandaag verder gegaan aan code schrijven.
 ## 29/03/2024
 
 Dit weekend ben ik bezig geweest met de deeltaak die we woensdag van Krijn hebben gekregen.
+
+## 02/04/2024
+
+Op school hebben we de deeltaak besproken en gecheckpoint. Daarna ben ik verder gaan bouwen aan een detailpagina voor de initiatieven.
+Ik heb nog getest op verschillende browsers en devices. Zie hier: [Testen](https://github.com/Ryank2004/the-web-is-for-everyone-interactive-functionality/wiki/Testen)
+
+## 03/04/2024
+
+Vandaag ben ik bezig geweest met het voorbereiden van de sprint review met de opdrachtgever.
+Ook heb ik nog even mijn documentatie op orde gebracht.
+
+## 04/04/2024
+
+Ik heb net de online sprint review gehad met mijn opdrachtgever. Het ging prima. Ik heb het uitgebreid opschreven op deze pagina:
