@@ -165,13 +165,5 @@ Deze hele uitdrukking wordt gebruikt in methodes zoals string.replace() om alle 
 
 De reden om dit te doen in webontwikkeling is meestal om URL-paden te normaliseren voor vergelijking of andere doeleinden, omdat sommige frameworks of situaties een leidende of volgende slash vereisen, terwijl andere dat niet doen. Dit zorgt ervoor dat, ongeacht hoe de paden zijn opgezet, ze op een consistente manier kunnen worden vergeleken.
 
-### Progressive Enhancement
-
-Als de gebruiker geen CSS of JavaScript aan heeft staan moet de website nog wel functioneren (core functionality). Pure HTML dus. Dit heb ik getest.
-
-<img width="605" alt="Screenshot 2024-04-04 at 18 50 41" src="https://github.com/Ryank2004/the-web-is-for-everyone-interactive-functionality/assets/25478764/622c5b00-66a2-42dd-9646-dfa377d2f0d0">
-
-
-Alles werkt nog, behalve dat ik tijdens het maken van de HTML 2 aparte menu's heb gemaakt voor mobiel en desktop. Die zijn beide zichtbaar als de CSS uit staat. Het is niet mooi maar ze werken wel allebei. De rest van de website is nog steeds bruikbaar.
 
 
