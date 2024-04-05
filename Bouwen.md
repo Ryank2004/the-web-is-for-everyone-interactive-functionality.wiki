@@ -100,6 +100,77 @@ Ik maak gebruik van SVG images voor mijn "golven". Deze maak ik op https://www.s
 }
 
 ```
+
+### Hamburger menu
+
+Voor mijn mobiele variant wou ik een hamburger menu maken. Mijn idee was om hem van links het scherm in te laten komen. Niet over de content heen maar dat het opgeschoven word. Ik moest gelijk denken aan translateX: viewport width. Met dit ben ik aan de slag gegaan.
+
+```CSS
+
+body.slide-right {
+    transform: translateX(30vw);
+    overflow: hidden;
+}
+
+.hamburger {
+    display: block;
+    cursor: pointer;
+    padding-right: .2em;
+    transition: transform .5s;
+}
+
+@media screen and (min-width: 900px) {
+    
+    .hamburger {
+        display: none;
+    }
+}
+
+.bar {
+    display: block;
+    width: 35px;
+    height: 4.2px;
+    margin: 7px auto;
+    -webkit-transition: all 0.3s ease;
+    transition: all 0.3s ease;
+    background-color: var(--tekstKleur);
+}
+
+.hamburger.active {
+    transform: translateX(-24vw);
+}
+@media screen and (min-width: 500px) {
+    
+    .hamburger.active {
+        transform: translateX(-30vw);
+    } 
+}
+
+.hamburger.active .bar:nth-child(2) {
+    opacity: 0;
+  }
+
+.hamburger.active .bar:nth-child(1) {
+    transform: translateY(10.7px) rotate(45deg);
+  }
+
+.hamburger.active .bar:nth-child(3) {
+    transform: translateY(-10.7px) rotate(-45deg);
+  }
+```
+```JavaScript
+const hamburger = document.querySelector(".hamburger");
+
+hamburger.addEventListener("click", () => {
+  hamburger.classList.toggle("active");
+  document.body.classList.toggle("slide-right");
+});
+```
+Wat ik uiteindelijk heb gedaan is een menu buiten de viewport bouwen. Vervolgens maak ik een class voor op de body die de "vw" laat opschuiven. Met javaScript toggle ik deze class, wanneer er geklikt word op het hamburger menu.
+Om de interactie te enhancen wil ik dat de 3 strepen van het menu animeren tot een X waneer er op geklikt is, zodat de gebruiker weet dat hij daar op kan klikken om het menu weer te sluiten.
+Dit heb ik gedaan door voor elke "bar" een verschillende active class te maken die met dezelfde JavaScript functie word uitgevoerd.
+Ik ben erg tevreden met hoe het er nu uitziet, alleen is er één probleem. Wanneer de body opschuift verdwijnt het hamburger menu, dus ook het kruis om het menu mee te sluiten. Dit heb ik gefixt door ook een transform op het hamburger menu te zetten.
+
 ### Feedback & Feedforward
 
 **Feedback**
@@ -109,6 +180,8 @@ Als je over de buttons heen hoverd verandert de kleur, dit laat zien dat het iet
 **Feedforward**
 
 Als feedforward heb ik alleen nog maar cursor states gebruikt. Wanneer de gebruiker hovered over iets waar hij op kan klikken veranderd de cursor naar een pointer. Zo weet de gebruiker dat hij er op kan klikken.
+
+Het transformerende menu op mobiel valt ook onder feedforward. Nadat de gebruiker op het menu icoon klikt animeert deze in een kruisje, wat aanduidt dat de gebruiker hierop kan klikken om het menu te sluiten.
 
 ### Javascript uitleg voor active states header
 
